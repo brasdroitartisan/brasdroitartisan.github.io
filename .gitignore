@@ -1,0 +1,10 @@
+*.csv
+*.csv.*
+*.bak
+outreach/
+pages/
+emails.md
+.env*
+*.key
+*.pem
+securite/backup-*/
